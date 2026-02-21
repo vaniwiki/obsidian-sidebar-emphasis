@@ -1,0 +1,9 @@
+{
+  "id": "sidebar-emphasis",
+  "name": "Sidebar Emphasis",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Shows all emphasized (italic/bold) words from the current page in a sidebar panel with click-to-jump.",
+  "author": "VANIWIKI",
+  "isDesktopOnly": false
+}
